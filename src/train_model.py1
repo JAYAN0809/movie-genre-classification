@@ -36,5 +36,6 @@ print("Accuracy:", accuracy_score(y_test, predictions))
 
 # Save model
 pickle.dump(model, open("model/genre_model.pkl", "wb"))
+pickle.dump(vectorizer, open("model/vectorizer.pkl", "wb"))
 
 print("Model trained and saved successfully")
